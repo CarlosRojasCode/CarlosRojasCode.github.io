@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carlos Rojas Sánchez — Desarrollador backend</title>
+  <meta name="description" content="Portfolio de Carlos Rojas Sánchez, desarrollador backend en Sevilla: Java, Spring Boot, Odoo y PostgreSQL, con formación en diseño y marketing.">
+  <meta name="theme-color" content="#F3EFE6">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Carlos Rojas Sánchez — Desarrollador backend">
+  <meta property="og:description" content="Desarrollo backend con visión de producto y diseño. Java, Spring Boot, Odoo y PostgreSQL.">
+  <meta property="og:url" content="https://carlosrojascode.github.io/">
+  <meta property="og:image" content="https://carlosrojascode.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://carlosrojascode.github.io/">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ Cabecera ============ -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Carlos Rojas, ir al inicio">Carlos Rojas</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-toggle__label">Menú</span>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ol>
+          <li><a href="#proyectos"><span class="mono">01</span> Proyectos</a></li>
+          <li><a href="#diseno"><span class="mono">02</span> Diseño</a></li>
+          <li><a href="#sobre-mi"><span class="mono">03</span> Sobre mí</a></li>
+          <li><a href="#contacto"><span class="mono">04</span> Contacto</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ 00 · Portada ============ -->
+    <section class="hero wrap" id="inicio" aria-labelledby="hero-title">
+      <p class="hero__kicker mono">Portfolio · Sevilla · 2026</p>
+
+      <div class="hero__name">
+        <h1 id="hero-title" class="hero__title">
+          <span>Carlos</span>
+          <span>Rojas</span>
+        </h1>
+        <!-- Cota de maquetación: el valor que muestra es el mismo que usa el CSS -->
+        <p class="cota" aria-hidden="true">
+          <span class="cota__label mono">Archivo 800 · ancho 125% · clamp(3.5rem, 17vw, 13rem)</span>
+        </p>
+      </div>
+
+      <div class="hero__grid">
+        <div class="hero__lead">
+          <p class="hero__claim">Desarrollo backend con visión de producto y&nbsp;diseño.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn--ghost" href="assets/docs/CV_Carlos_Rojas_Sanchez.pdf" download>
+              Descargar CV <span class="btn__meta mono">PDF · 87 KB</span>
+            </a>
+          </div>
+        </div>
+
+        <dl class="spec hero__spec">
+          <div><dt>Perfil</dt><dd>Backend · Java, Spring Boot, Odoo</dd></div>
+          <div><dt>Base</dt><dd>Dos Hermanas, Sevilla</dd></div>
+          <div><dt>Formación</dt><dd>DAM (2026) + Marketing y Publicidad (2023)</dd></div>
+          <div><dt>Busco</dt><dd>Equipo de desarrollo backend</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 01 · Proyectos ============ -->
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-head__num mono">01</p>
+          <h2 class="section-head__title" id="proyectos-title">Proyectos</h2>
+          <p class="section-head__note mono">3 proyectos · Java · Spring Boot · PostgreSQL · Android</p>
+        </header>
+
+        <!-- ---------- BEST XI ---------- -->
+        <article class="project project--bestxi" id="best-xi" aria-labelledby="bestxi-title">
+          <header class="project__head">
+            <p class="project__index mono">01/03 — Proyecto principal</p>
+            <h3 class="project__title" id="bestxi-title">BEST XI</h3>
+            <p class="project__pitch">Predice la probabilidad de que un futbolista de LaLiga sea titular en un partido y explica el porqué en lenguaje sencillo.</p>
+          </header>
+
+          <figure class="frame project__shot">
+            <img src="assets/img/bestxi-inicio-1400.webp"
+                 srcset="assets/img/bestxi-inicio-800.webp 800w, assets/img/bestxi-inicio-1400.webp 1400w, assets/img/bestxi-inicio-1890.webp 1890w"
+                 sizes="(min-width: 75rem) 72rem, 94vw"
+                 width="1890" height="915" loading="lazy" decoding="async"
+                 alt="Página de inicio de BEST XI: titular «Anticípate al once inicial» y una tarjeta de ejemplo con un 78 % de probabilidad de titularidad.">
+            <figcaption class="mono">fig. 1.1 — Inicio · best-xi-lake.vercel.app</figcaption>
+          </figure>
+
+          <div class="project__grid">
+            <dl class="spec project__spec">
+              <div><dt>Problema</dt><dd>Saber si un jugador saldrá de inicio exige cruzar a mano alineaciones, cambios de entrenador, lesiones y sanciones.</dd></div>
+              <div><dt>Solución</dt><dd>Un backend en Spring Boot que importa datos reales de API-Football a PostgreSQL y calcula una probabilidad con un modelo ponderado, validado con un <i>backtest</i> sobre la temporada 2023/24.</dd></div>
+              <div><dt>Stack</dt><dd><ul class="stack mono"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Data JPA</li><li>Flyway</li><li>PostgreSQL 16</li><li>React 19 + Vite</li><li>Bot de Telegram</li><li>Docker</li></ul></dd></div>
+              <div><dt>Despliegue</dt><dd class="mono deploy">Vercel (web) → Render (API) → Neon (PostgreSQL)</dd></div>
+            </dl>
+
+            <div class="metric">
+              <p class="metric__value">78<span>%</span></p>
+              <div class="metric__text">
+                <p class="metric__label">de acierto en 2.120 predicciones de LaLiga 2023/24, usando solo los datos anteriores a cada partido.</p>
+                <p class="metric__note mono">Pesos ajustados con el Betis · validado con Sevilla (79 %) y Villarreal (77 %)</p>
+              </div>
+            </div>
+
+            <figure class="frame frame--dark project__detail">
+              <img src="assets/img/bestxi-ficha-700.webp" width="700" height="874" loading="lazy" decoding="async"
+                   alt="Ficha de Ivan Rakitić para el Sevilla - Real Sociedad: 49 % de probabilidad, probable suplente, con el desglose de titularidades recientes y la explicación.">
+              <figcaption class="mono">fig. 1.2 — Ficha de predicción con explicación</figcaption>
+            </figure>
+          </div>
+
+          <div class="model">
+            <h4 class="model__title mono">Modelo · peso de cada factor</h4>
+            <table class="weights">
+              <caption class="visually-hidden">Factores del modelo de titularidad y su peso</caption>
+              <tbody>
+                <tr style="--w: 40"><th scope="row">Titularidades en los últimos 3 partidos</th><td><span class="bar" aria-hidden="true"></span><span class="mono">40 %</span></td></tr>
+                <tr style="--w: 30"><th scope="row">Titularidades en los últimos 5 partidos</th><td><span class="bar" aria-hidden="true"></span><span class="mono">30 %</span></td></tr>
+                <tr style="--w: 20"><th scope="row">Titularidades con el entrenador actual</th><td><span class="bar" aria-hidden="true"></span><span class="mono">20 %</span></td></tr>
+                <tr style="--w: 10"><th scope="row">Titularidades en toda la temporada</th><td><span class="bar" aria-hidden="true"></span><span class="mono">10 %</span></td></tr>
+              </tbody>
+            </table>
+            <p class="model__note">Las ausencias justificadas por lesión o sanción no cuentan en contra del jugador, y si el entrenador acaba de llegar se aplica una ponderación alternativa.</p>
+          </div>
+
+          <ul class="links">
+            <li><a href="https://best-xi-lake.vercel.app/" target="_blank" rel="noopener">Probar la demo <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/CarlosRojasCode/best-xi" target="_blank" rel="noopener">Código en GitHub <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </article>
+
+        <!-- ---------- Job Tracker API ---------- -->
+        <article class="project project--api" id="job-tracker" aria-labelledby="jt-title">
+          <div class="project__text">
+            <header class="project__head">
+              <p class="project__index mono">02/03 — API REST</p>
+              <h3 class="project__title" id="jt-title">Job Tracker API</h3>
+              <p class="project__pitch">Una API para llevar el seguimiento de una búsqueda de empleo: registrar candidaturas y su estado sin depender de una hoja de cálculo.</p>
+            </header>
+
+            <dl class="spec project__spec">
+              <div><dt>Problema</dt><dd>Con decenas de candidaturas abiertas es fácil perder la pista de qué se envió, cuándo y en qué punto está cada una.</dd></div>
+              <div><dt>Solución</dt><dd>CRUD completo con arquitectura en capas (<span class="mono">Controller → Service → Repository</span>). El esquema lo controla Flyway con migraciones versionadas e Hibernate solo lo valida, así que los cambios en la base de datos son predecibles y trazables.</dd></div>
+              <div><dt>Stack</dt><dd><ul class="stack mono"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Data JPA</li><li>PostgreSQL 16</li><li>Flyway</li><li>OpenAPI / Swagger</li><li>Docker multi-stage</li><li>Maven</li></ul></dd></div>
+              <div><dt>Despliegue</dt><dd class="mono deploy">Render · Docker + PostgreSQL gestionado</dd></div>
+            </dl>
+
+            <ul class="links">
+              <li><a href="https://job-tracker-44ay.onrender.com/api/candidaturas" target="_blank" rel="noopener">Ver la API en producción <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/CarlosRojasCode/Job-Tracker" target="_blank" rel="noopener">Código en GitHub <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+
+          <div class="project__media">
+            <!-- Petición y respuesta reales, maquetadas en HTML en lugar de una captura -->
+            <figure class="terminal" aria-labelledby="terminal-cap">
+              <div class="terminal__bar mono">
+                <span class="method method--post">POST</span>
+                <span class="terminal__path">/api/candidaturas</span>
+                <span class="status">201 Created · 686 ms</span>
+              </div>
+<pre class="terminal__code" tabindex="0"><code><span class="t-mute">// petición</span>
+{
+  <span class="t-key">"empresa"</span>: <span class="t-str">"TechCorp"</span>,
+  <span class="t-key">"puesto"</span>: <span class="t-str">"Java Backend Developer"</span>,
+  <span class="t-key">"fechaEnvio"</span>: <span class="t-str">"2026-07-30"</span>,
+  <span class="t-key">"estado"</span>: <span class="t-str">"ENVIADA"</span>,
+  <span class="t-key">"comentarios"</span>: <span class="t-str">"Aplicado vía LinkedIn"</span>
+}
+
+<span class="t-mute">// respuesta · el id lo genera la base de datos</span>
+{
+  <span class="t-key">"id"</span>: <span class="t-num">65</span>,
+  <span class="t-key">"empresa"</span>: <span class="t-str">"TechCorp"</span>,
+  <span class="t-key">"puesto"</span>: <span class="t-str">"Java Backend Developer"</span>,
+  <span class="t-key">"estado"</span>: <span class="t-str">"ENVIADA"</span>
+}</code></pre>
+              <figcaption class="mono" id="terminal-cap">fig. 2.1 — Alta de una candidatura contra la API desplegada</figcaption>
+            </figure>
+
+            <table class="endpoints">
+              <caption class="mono">Endpoints</caption>
+              <thead><tr><th scope="col">Método</th><th scope="col">Ruta</th><th scope="col">Acción</th></tr></thead>
+              <tbody>
+                <tr><td><span class="method">GET</span></td><td class="mono">/api/candidaturas</td><td>Lista todas</td></tr>
+                <tr><td><span class="method">GET</span></td><td class="mono">/api/candidaturas/{id}</td><td>Busca por id</td></tr>
+                <tr><td><span class="method method--post">POST</span></td><td class="mono">/api/candidaturas</td><td>Crea</td></tr>
+                <tr><td><span class="method method--put">PUT</span></td><td class="mono">/api/candidaturas/{id}</td><td>Actualiza</td></tr>
+                <tr><td><span class="method method--del">DELETE</span></td><td class="mono">/api/candidaturas/{id}</td><td>Elimina</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- ---------- Engañón ---------- -->
+        <article class="project project--app" id="enganon" aria-labelledby="eng-title">
+          <div class="project__media">
+            <ul class="phones" aria-label="Pantallas de la aplicación">
+              <li>
+                <figure>
+                  <img src="assets/img/enganon-inicio-380.webp" srcset="assets/img/enganon-inicio-380.webp 380w, assets/img/enganon-inicio-760.webp 760w" sizes="(min-width: 64rem) 14rem, 60vw"
+                       width="760" height="1598" loading="lazy" decoding="async"
+                       alt="Pantalla de inicio de Engañón: logotipo, el lema «Intenta ser el más embustero» y los botones Jugar, ¿Cómo jugar? y Sugerencias sobre un fondo de lacería andalusí.">
+                  <figcaption class="mono">3.1 Inicio</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="assets/img/enganon-rol-239.webp" width="239" height="541" loading="lazy" decoding="async"
+                       alt="Pantalla de reparto de roles: «Tu identidad es secreta», con una carta ilustrada de la Alhambra que se desliza hacia arriba para ver el rol.">
+                  <figcaption class="mono">3.2 Reparto de roles</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="assets/img/enganon-sugerencias-380.webp" srcset="assets/img/enganon-sugerencias-380.webp 380w, assets/img/enganon-sugerencias-760.webp 760w" sizes="(min-width: 64rem) 14rem, 60vw"
+                       width="760" height="1600" loading="lazy" decoding="async"
+                       alt="Pantalla de sugerencias: un texto escrito por el usuario y el menú del sistema para enviarlo por correo.">
+                  <figcaption class="mono">3.3 Sugerencias</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+
+          <div class="project__text">
+            <header class="project__head">
+              <p class="project__index mono">03/03 — App Android · Proyecto final de DAM</p>
+              <h3 class="project__title" id="eng-title">Engañón</h3>
+              <p class="project__pitch">Un juego de impostor para jugar en grupo con un solo móvil, ambientado en el léxico y el arte andaluz.</p>
+            </header>
+
+            <dl class="spec project__spec">
+              <div><dt>Problema</dt><dd>Los juegos de impostor necesitan repartir roles en secreto y llevar el estado de la partida sin que nadie vea lo que no debe.</dd></div>
+              <div><dt>Solución</dt><dd>App nativa que gestiona los roles y los estados de la partida para todo el grupo. La identidad visual, con lacería andalusí y expresiones andaluzas, también es mía.</dd></div>
+              <div><dt>Stack</dt><dd><ul class="stack mono"><li>Java</li><li>Android Studio</li><li>SQLite</li><li>XML · Material Design</li></ul></dd></div>
+            </dl>
+
+            <ul class="links">
+              <li><a href="https://github.com/CarlosRojasCode/Enganon-Android-App/releases/tag/v1.0.0" target="_blank" rel="noopener">Descargar APK v1.0.0 <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/CarlosRojasCode/Enganon-Android-App" target="_blank" rel="noopener">Código en GitHub <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 02 · Diseño y marketing ============ -->
+    <section class="section section--design" id="diseno" aria-labelledby="diseno-title">
+      <div class="wrap">
+        <header class="section-head section-head--minor">
+          <p class="section-head__num mono">02</p>
+          <h2 class="section-head__title" id="diseno-title">Diseño y marketing</h2>
+          <p class="section-head__note">Antes de programar, diseñaba para clientes. Hoy aplico ese oficio a las interfaces y a la forma de presentar un producto.</p>
+        </header>
+
+        <!-- Cada enlace apunta a la imagen grande: sin JS funciona igual; con JS se abre en un <dialog>. -->
+        <ul class="gallery" data-gallery>
+          <li class="work">
+            <a class="work__link" href="assets/img/cartel-jamon-723.webp" data-caption="Cartel · 1.er Concurso Nacional de Cortadores de Jamón, Montequinto">
+              <img src="assets/img/cartel-jamon-723.webp" width="723" height="513" loading="lazy" decoding="async" alt="Cartel verde y dorado del 1.er Concurso Nacional de Cortadores de Jamón de Montequinto, con la fachada de la parroquia y un cortador dibujado a línea.">
+            </a>
+            <p class="work__cap"><span class="mono">Cartel</span> Concurso de Cortadores de Jamón</p>
+          </li>
+          <li class="work">
+            <a class="work__link" href="assets/img/artis-dental-1200.webp" data-caption="Identidad visual · Artis Dental, clínica dental">
+              <img src="assets/img/artis-dental-600.webp" width="600" height="427" loading="lazy" decoding="async" alt="Logotipo de Artis Dental: monograma AD en blanco y rosa sobre negro, con un diente integrado en la A.">
+            </a>
+            <p class="work__cap"><span class="mono">Identidad</span> Artis Dental</p>
+          </li>
+          <li class="work">
+            <a class="work__link" href="assets/img/el-otro-yo-1200.webp" data-caption="Ilustración editorial · El otro yo, de Mario Benedetti">
+              <img src="assets/img/el-otro-yo-600.webp" width="600" height="535" loading="lazy" decoding="async" alt="Ilustración vectorial para «El otro yo» de Mario Benedetti: un chico y su sombra caminan por una acera bajo una ventana con una figura encapuchada.">
+            </a>
+            <p class="work__cap"><span class="mono">Ilustración</span> El otro yo · Benedetti</p>
+          </li>
+          <li class="work work--tile work--light">
+            <a class="work__link" href="assets/img/union-bebedores-900.webp" data-caption="Escudo · Unión Bebedores Club">
+              <img src="assets/img/union-bebedores-500.webp" width="500" height="501" loading="lazy" decoding="async" alt="Escudo circular negro y turquesa de Unión Bebedores Club, 2022, con un monograma de líneas en el centro.">
+            </a>
+            <p class="work__cap"><span class="mono">Escudo</span> Unión Bebedores Club</p>
+          </li>
+          <li class="work work--tile work--light">
+            <a class="work__link" href="assets/img/timbalito-1000.webp" data-caption="Mascota · Timbalito">
+              <img src="assets/img/timbalito-500.webp" width="500" height="429" loading="lazy" decoding="async" alt="Timbalito, mascota ilustrada: un timbal sonriente con brazos, baquetas y botas.">
+            </a>
+            <p class="work__cap"><span class="mono">Mascota</span> Timbalito</p>
+          </li>
+          <li class="work work--tile work--dark">
+            <a class="work__link" href="#best-xi" data-internal>
+              <img src="assets/img/bxi-logo-700.webp" width="700" height="484" loading="lazy" decoding="async" alt="Logotipo BXI con trazo irregular, relleno en verde lima y blanco.">
+            </a>
+            <p class="work__cap"><span class="mono">Identidad</span> BEST XI · <a href="#best-xi">ver proyecto</a></p>
+          </li>
+          <li class="work">
+            <a class="work__link" href="assets/img/vogue-1000.webp" data-caption="Portada editorial · Vogue England">
+              <img src="assets/img/vogue-500.webp" width="500" height="675" loading="lazy" decoding="async" alt="Portada de revista Vogue England con Jude Bellingham sobre fondo rojo y los titulares Golden Boy y Sport and Style.">
+            </a>
+            <p class="work__cap"><span class="mono">Editorial</span> Portada Vogue</p>
+          </li>
+          <li class="work">
+            <a class="work__link" href="assets/img/wow-1000.webp" data-caption="Fotomontaje · Portada de videojuego">
+              <img src="assets/img/wow-500.webp" width="500" height="749" loading="lazy" decoding="async" alt="Fotomontaje vertical de una portada de videojuego: criaturas fantásticas en acantilados sobre una ciudad vista desde lo alto.">
+            </a>
+            <p class="work__cap"><span class="mono">Fotomontaje</span> Portada de videojuego</p>
+          </li>
+
+          <!-- Trabajos adicionales: ocultos hasta pulsar «Ver más» -->
+          <li class="work" data-extra>
+            <a class="work__link" href="assets/img/feid-1000.webp" data-caption="Cartel · Feid">
+              <img src="assets/img/feid-500.webp" width="500" height="625" loading="lazy" decoding="async" alt="Cartel del artista Feid con tratamiento de color verde saturado, ilustraciones tipo sticker y el texto FERXXO en amarillo.">
+            </a>
+            <p class="work__cap"><span class="mono">Cartel</span> Feid</p>
+          </li>
+          <li class="work work--tile work--light" data-extra>
+            <a class="work__link" href="assets/img/sevilla-walker-700.webp" data-caption="Logotipo · Sevilla Walker">
+              <img src="assets/img/sevilla-walker-700.webp" width="700" height="418" loading="lazy" decoding="async" alt="Logotipo Sevilla Walker en rojo con rotulación tipo grafiti y un personaje caminando con una bandera, dentro de una corona de laurel.">
+            </a>
+            <p class="work__cap"><span class="mono">Logotipo</span> Sevilla Walker</p>
+          </li>
+          <li class="work" data-extra>
+            <a class="work__link" href="assets/img/avatar-1446.webp" data-caption="Cubierta de libro · Avatar, detrás de los bosques">
+              <img src="assets/img/avatar-800.webp" width="800" height="353" loading="lazy" decoding="async" alt="Cubierta desplegada de un libro sobre Avatar, con contraportada, lomo, portada y solapas maquetadas.">
+            </a>
+            <p class="work__cap"><span class="mono">Editorial</span> Cubierta de libro · Avatar</p>
+          </li>
+          <li class="work work--tile work--light" data-extra>
+            <a class="work__link" href="assets/img/bluwaves-1400.webp" data-caption="Identidad visual · Bluwaves (proyecto académico)">
+              <img src="assets/img/bluwaves-700.webp" width="700" height="266" loading="lazy" decoding="async" alt="Logotipo de Bluwaves, marca de material deportivo acuático: una ola azul dentro de un círculo junto al nombre.">
+            </a>
+            <p class="work__cap"><span class="mono">Identidad</span> Bluwaves · académico</p>
+          </li>
+        </ul>
+
+        <button class="btn btn--ghost gallery-more" type="button" data-gallery-more hidden>Ver 4 trabajos más</button>
+
+        <p class="design-tools mono">Illustrator · Photoshop · InDesign · WordPress · SEO</p>
+      </div>
+    </section>
+
+    <!-- ============ 03 · Sobre mí ============ -->
+    <section class="section" id="sobre-mi" aria-labelledby="sobre-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-head__num mono">03</p>
+          <h2 class="section-head__title" id="sobre-title">Sobre mí</h2>
+        </header>
+
+        <div class="about">
+          <figure class="about__photo">
+            <img src="assets/img/carlos-480.webp" srcset="assets/img/carlos-480.webp 480w, assets/img/carlos-800.webp 800w" sizes="(min-width: 64rem) 22rem, 70vw"
+                 width="800" height="939" loading="lazy" decoding="async" alt="Retrato de Carlos Rojas sonriendo, con camisa blanca, corbata negra y beca de color cobre.">
+          </figure>
+
+          <div class="about__text">
+            <p class="about__lead">Vengo del marketing y he llegado al código. Esa mezcla es lo que aporto.</p>
+            <p>Estudié Marketing y Publicidad y trabajé en XTRARED haciendo diseño gráfico, SEO y webs en WordPress. Después me formé en Desarrollo de Aplicaciones Multiplataforma y en INCloud Solutions, partner de Odoo, pasé a trabajar en el backend: módulos en Python, PostgreSQL, Docker, migraciones de datos y también reuniones con clientes y formación de usuarios.</p>
+            <p>Tener los dos perfiles me sirve para algo concreto: entiendo qué necesitan el negocio y el usuario antes de escribir código, me entiendo con los equipos de diseño y marketing, y cuido que lo que construyo se pueda usar y explicar.</p>
+          </div>
+
+          <div class="about__cv">
+            <h3 class="minor-title mono">Recorrido</h3>
+            <ol class="timeline">
+              <li>
+                <p class="timeline__date mono">2025 — 2026</p>
+                <p class="timeline__role">Desarrollador de software · <strong>INCloud Solutions</strong></p>
+                <p class="timeline__desc">Partner de Odoo. Módulos en Python con herencia y lógica de negocio, configuración de ventas, compras, inventario y contabilidad, vistas e informes en XML, PostgreSQL y entornos Docker. La empresa me volvió a seleccionar para una segunda etapa (feb–abr 2025 y feb–may 2026).</p>
+              </li>
+              <li>
+                <p class="timeline__date mono">2024 — 2026</p>
+                <p class="timeline__role">Técnico Superior en DAM · <strong>MPE Forma</strong></p>
+                <p class="timeline__desc">Programación orientada a objetos, bases de datos y desarrollo de interfaces. Proyecto final: Engañón.</p>
+              </li>
+              <li>
+                <p class="timeline__date mono">2023</p>
+                <p class="timeline__role">Técnico de marketing y diseño · <strong>XTRARED</strong></p>
+                <p class="timeline__desc">Diseño gráfico con Adobe, SEO, gestión de webs en WordPress y análisis de requisitos con clientes.</p>
+              </li>
+              <li>
+                <p class="timeline__date mono">2021 — 2023</p>
+                <p class="timeline__role">Técnico Superior en Marketing y Publicidad · <strong>IES Los Viveros</strong></p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="skills">
+            <div class="skills__col">
+              <h3 class="minor-title mono">Código</h3>
+              <ul>
+                <li>Java · Spring Boot · Spring Data JPA</li>
+                <li>Python · Odoo ERP</li>
+                <li>PostgreSQL · SQL · Flyway · SQLite</li>
+                <li>APIs REST · OpenAPI</li>
+                <li>Docker · Git</li>
+                <li>Android (Java) · React</li>
+              </ul>
+            </div>
+            <div class="skills__col">
+              <h3 class="minor-title mono">Diseño y marketing</h3>
+              <ul>
+                <li>UI/UX</li>
+                <li>Illustrator · Photoshop · InDesign</li>
+                <li>Identidad visual · cartelería</li>
+                <li>SEO · WordPress</li>
+              </ul>
+            </div>
+            <div class="skills__col">
+              <h3 class="minor-title mono">Idiomas</h3>
+              <ul>
+                <li>Español · nativo</li>
+                <li>Inglés · B1, técnico</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 04 · Contacto ============ -->
+  <footer class="contact" id="contacto" aria-labelledby="contacto-title">
+    <div class="wrap">
+      <header class="section-head section-head--inverse">
+        <p class="section-head__num mono">04</p>
+        <h2 class="section-head__title" id="contacto-title">Contacto</h2>
+      </header>
+
+      <p class="contact__intro">Busco incorporarme a un equipo de backend. Si tienes un puesto o un proyecto, escríbeme.</p>
+
+      <div class="contact__email">
+        <a class="contact__mail" href="mailto:car.rojas.sanchez@gmail.com">car.rojas.sanchez<wbr>@gmail.com</a>
+        <button class="copy-btn mono" type="button" data-copy="car.rojas.sanchez@gmail.com" hidden>Copiar</button>
+        <span class="copy-status mono" role="status" aria-live="polite"></span>
+      </div>
+
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/carlosrojasanchez/" target="_blank" rel="noopener"><span class="mono">in</span> LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/CarlosRojasCode" target="_blank" rel="noopener"><span class="mono">gh</span> GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="assets/docs/CV_Carlos_Rojas_Sanchez.pdf" download><span class="mono">cv</span> Currículum en PDF <span aria-hidden="true">↓</span></a></li>
+      </ul>
+
+      <div class="colophon mono">
+        <p>© 2026 Carlos Rojas Sánchez</p>
+        <p>Diseñado y programado a mano: HTML, CSS y un poco de JavaScript, sin frameworks. Tipografías Archivo y JetBrains Mono.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Visor de la galería -->
+  <dialog class="lightbox" aria-label="Trabajo ampliado">
+    <form method="dialog"><button class="lightbox__close mono" type="submit">Cerrar <span aria-hidden="true">✕</span></button></form>
+    <figure>
+      <img class="lightbox__img" src="data:," alt="">
+      <figcaption class="lightbox__cap mono"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>

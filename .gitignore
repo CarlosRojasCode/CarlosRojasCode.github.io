@@ -1,0 +1,13 @@
+# Imágenes originales sin optimizar: la web solo usa assets/img
+/best-xi/
+/diseño-marketing/
+/engañon/
+/job-tracker/
+/CV_Carlos_Rojas_Sanchez.pdf
+# PDF del portfolio para enviar: se genera aparte, no forma parte de la web
+/Portfolio_Carlos_Rojas_Sanchez.pdf
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
